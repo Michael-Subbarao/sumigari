@@ -48,8 +48,17 @@ clash(k,on){return on.some(o=>{const a=KANJI[o],b=KANJI[k];if(a.en.split(',')[0]
 // every kanji of the deck you have painted right at least once: it stays yours
 mine:(lv,S)=>(got[lv]||[]).filter(k=>S[k]?.ok>0),
 // new kanji wait while many are still being learned or are fading, so old ones are never buried
-ready(lv,S,now=Date.now()){const M=got[lv].filter(k=>S[k]?.ok),busy=M.filter(k=>boxOf(S[k])<2).length,due=M.filter(k=>boxOf(S[k])>1&&(S[k].d||0)<=now).length;return busy<6&&busy+due<14&&got[lv].some(k=>!S[k]?.ok)},
-fresh(lv,S,not,n){const o=[],on=[...not];for(const k of got[lv]){if(o.length>=n)break;if(S[k]?.ok||on.includes(k)||o.some(q=>KANJI[q].e===KANJI[k].e))continue;if(Deck.clash(k,on.slice(-40)))continue;o.push(k);on.push(k)}return o},
+// New kanji come in sets of ten that make real words with each other. The next set waits until this one is learned.
+SET:10,learnt:r=>!!r&&(boxOf(r)>1||r.n>0),
+set(lv,S,B){const X=got[lv],W=WL[lv]||[],fin=k=>Deck.learnt(S[k]);let b=(B[lv]||[]).filter(k=>KANJI[k]);if(b.length&&b.some(k=>!fin(k)))return b;const left=X.filter(k=>!S[k]?.ok);b=X.filter(k=>S[k]?.ok&&!fin(k)).slice(0,10);
+// grow the set around the most common kanji left: each pick is the one that finishes the most words
+const on=new Set(X.filter(k=>S[k]?.ok)),C=left.slice(0,90),rk=lv>5?.14:.03,cs=new Set(C),ok=(w,c)=>{for(const x of w.w)if(x!==c&&!on.has(x))return false;return true};const by={};for(const w of W)for(const c of new Set(w.w))if(cs.has(c))(by[c]=by[c]||[]).push(w);
+while(b.length<10&&C.length){let best=null,bs=-1e9;C.forEach((c,i)=>{if(b.includes(c))return;const L=by[c]||[];let n=0,m=0;for(const w of L){if(ok(w,c))n++;else if([...w.w].every(x=>x===c||on.has(x)||cs.has(x)))m++}const v=Math.min(4,n)+Math.min(1,m*.25)-i*rk;if(v>bs&&!Deck.clash(c,b)){bs=v;best=c}});if(!best)break;b.push(best);on.add(best);C.splice(C.indexOf(best),1)}
+B[lv]=b;return b},
+// words a set makes with what is already known
+made(lv,S,b){const on=new Set([...got[lv].filter(k=>S[k]?.ok),...b]);return(WL[lv]||[]).filter(w=>[...w.w].some(c=>b.includes(c))&&[...w.w].every(c=>on.has(c)))},
+ready(lv,S,B,now=Date.now()){const due=got[lv].filter(k=>boxOf(S[k])>1&&(S[k].d||0)<=now).length;return due<14&&Deck.set(lv,S,B).some(k=>!S[k]?.ok)},
+fresh(lv,S,B,not,n){const L=Deck.set(lv,S,B).filter(k=>!S[k]?.ok&&!not.includes(k)),o=[];for(const k of L)if(o.length<n&&!o.some(q=>KANJI[q].e===KANJI[k].e))o.push(k);return o},
 // next kanji for a god: due ones first (weakest, then oldest), then new ones, most common first
 next(lv,el,S,not=[],now=Date.now()){const A=got[lv].filter(k=>(!el||KANJI[k].e===el)&&!not.includes(k)),on=not.filter(k=>KANJI[k]);const due=A.filter(k=>S[k]&&(S[k].d||0)<=now).sort((a,b)=>boxOf(S[a])-boxOf(S[b])||(S[a].d||0)-(S[b].d||0)),nw=A.filter(k=>!S[k]),rest=A.filter(k=>S[k]&&S[k].d>now).sort((a,b)=>S[a].d-S[b].d);
 const clash=k=>Deck.clash(k,on);

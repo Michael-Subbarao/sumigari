@@ -12,7 +12,7 @@
  <div class="menu"><button id="upd" hidden>A new version is ready. Tap to use it.</button><div id="dkw"><p id="dkInfo"></p><div id="decks" role="group" aria-label="Kanji deck"></div></div><button class="btn red" id="bPlay">Enter the night</button><button class="btn" id="bBook">Book of kanji</button><button class="btn sm" id="bSet">Settings</button><label class="hard" id="lHard" hidden><input type="checkbox" id="cHard"> Blood moon (harder)</label></div></div>
 <div id="hud" hidden>
  <div id="bars"><div class="bar hp"><i></i><b></b></div><div class="bar ink"><i></i><b></b></div><div class="bar xp"><i></i></div></div>
- <div id="sky"><div class="arc"><i id="moon"></i></div><span id="lvl"></span></div>
+ <div id="sky"><div class="arc"><i id="moon"></i></div><span id="lvl"></span><span id="help" title="Helped in this land"></span></div>
  <button id="bPause" aria-label="Pause"><i></i><i></i></button>
  <div id="bless"></div>
  <div id="boss" hidden><p></p><div class="bar"><i></i></div><small></small></div>
@@ -21,7 +21,7 @@
 </div>
 <div id="coach" hidden></div><div id="stick" hidden><i></i></div>
 <div id="draw" hidden><canvas id="dc"></canvas><canvas id="dl"></canvas><div id="dtop"><p id="dmsg"></p></div><div id="tray"></div><div id="dbtn"><button class="btn sm" id="dUndo">Undo</button><button class="btn sm red" id="dDone" hidden>Done</button><button class="btn sm" id="dBack">Close</button></div></div>
-<div id="lesson" class="scr" hidden><div class="lg"><canvas class="lwash" width="600" height="600"></canvas><img alt=""></div><div class="lr"><div class="lhead"><span class="big" lang="ja"></span><div><h2></h2><p class="rd"></p></div></div><p class="mn"></p><div class="pad"><canvas id="lc"></canvas></div><p class="lmsg" aria-live="polite"></p><div class="lbtn"><button class="btn sm" id="lSkip">Show me</button><button class="btn sm" id="lPass">Skip lesson</button><button class="btn sm red" id="lGo" hidden>Continue</button></div></div></div>
+<div id="lesson" class="scr" hidden><div class="lg"><canvas class="lwash" width="600" height="600"></canvas><img alt=""></div><div class="lr"><div class="lhead"><span class="big" lang="ja"></span><div><h2></h2><p class="rd"></p></div></div><p class="mn"></p><div class="pad"><canvas id="lc"></canvas></div><p class="lmsg" aria-live="polite"></p><div class="lbtn"><button class="btn sm" id="lBack" hidden>Trace again</button><button class="btn sm" id="lSkip">Show me</button><button class="btn sm" id="lPass">Skip lesson</button><button class="btn sm red" id="lGo" hidden>Continue</button></div></div></div>
 <div id="level" class="scr" hidden><h2></h2><p class="sub"></p><div class="cards"></div><button class="btn sm" id="lvSkip">Skip and refill ink</button></div>
 <div id="pause" class="scr dim" hidden><div class="scroll"><h2>The night holds its breath</h2><div id="pk"></div><div class="row"><button class="btn red" id="pGo">Resume</button><button class="btn" id="pQuit">End this hunt</button></div><div class="row"><button class="btn sm" id="pSet">Settings</button></div></div></div>
 <div id="set" class="scr dim" hidden><div class="scroll"><h2>Settings</h2>
@@ -35,5 +35,5 @@
 <div id="book" class="scr" hidden><div class="bhead"><h2>Book of kanji</h2><button class="btn sm" id="bkX">Close</button></div><div class="bwrap"><div id="btabs"></div><div class="bsr"><p id="bsum"></p><button class="btn sm red" id="bPrac" hidden>Practise ten</button></div><div id="bgrid"></div><div id="bcw"><h3>Words that two kanji make</h3><div id="bcombo"></div></div><p class="cred">Stroke order data from <a href="https://kanjivg.tagaini.net">KanjiVG</a> by Ulrich Apel, CC BY-SA 3.0. Readings and meanings from KANJIDIC and JMdict by the <a href="https://www.edrdg.org">EDRDG</a>, CC BY-SA 4.0. Deck levels and most example words from <a href="https://www.tanos.co.uk/jlpt/">Jonathan Waller’s JLPT lists</a>. The JLPT publishes no official kanji list, so these levels are a well known estimate.</p></div></div>
 <div id="word" aria-live="polite"></div><div id="stage" aria-live="polite"></div><div id="toast" aria-live="polite"></div>
 <div id="load"><p lang="ja">墨</p><div class="bar"><i></i></div><span>Grinding the ink</span></div>
-<script src="js/atlas.js"></script><script src="js/kanji-data.js"></script><script src="js/brush.js"></script><script src="js/recog.js"></script><script src="js/decks.js"></script><script src="js/gl.js"></script><script src="js/audio.js"></script><script src="js/game.js"></script><script src="js/spells.js"></script><script src="js/ui.js"></script>
+<script src="js/atlas.js"></script><script src="js/kanji-data.js"></script><script src="js/brush.js"></script><script src="js/recog.js"></script><script src="js/decks.js"></script><script src="js/gl.js"></script><script src="js/audio.js"></script><script src="js/game.js"></script><script src="js/spells.js"></script><script src="js/quest.js"></script><script src="js/ui.js"></script>
 </body></html>
