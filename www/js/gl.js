@@ -107,7 +107,7 @@ function quad(t,sx,sy,sw,sh,S,x0,y0,x1,y1,x2,y2,x3,y3,c,a,fl,ad,ds){if(N>=MAX)fl
 f32[i]=x0;f32[i+1]=y0;f32[i+2]=u0;f32[i+3]=v0;u32[i+4]=C;u32[i+5]=M;i+=6;f32[i]=x1;f32[i+1]=y1;f32[i+2]=u1;f32[i+3]=v0;u32[i+4]=C;u32[i+5]=M;i+=6;f32[i]=x2;f32[i+1]=y2;f32[i+2]=u1;f32[i+3]=v1;u32[i+4]=C;u32[i+5]=M;i+=6;f32[i]=x3;f32[i+1]=y3;f32[i+2]=u0;f32[i+3]=v1;u32[i+4]=C;u32[i+5]=M;N++}
 const NO={};
 // upright sprite standing at ground point x,y and lifted by o.h. s = world px per art unit.
-R.spr=function(n,fi,x,y,s,o=NO){const d=A[n];if(!d)return;const f=d.f[fi%d.f.length|0];let z=1,X=x,Y=y;FG=0;if(!o.screen){const p=R.proj(x,y,o.h||0);if(!p)return;z=p.k;X=p.X;Y=p.Y;if(p.d>0)FG=R.fogAt(p.d)}
+R.spr=function(n,fi,x,y,s,o=NO){const d=A[n];if(!d)return;const nf=d.f.length,f=d.f[((fi%nf+nf)%nf)|0];let z=1,X=x,Y=y;FG=0;if(!o.screen){const p=R.proj(x,y,o.h||0);if(!p)return;z=p.k;X=p.X;Y=p.Y;if(p.d>0)FG=R.fogAt(p.d)}
 const k=s*z/d.u,kx=k*(o.sx??1),ky=k*(o.sy??1);let l=(f[5]-d.w*d.ax)*kx,t=(f[6]-d.h*d.ay)*ky,r=l+f[3]*kx,b=t+f[4]*ky;const m=Math.max(Math.abs(l),Math.abs(r),Math.abs(t),Math.abs(b))*1.5;if(X+m<0||X-m>R.W||Y+m<0||Y-m>R.H)return;
 const sh=(o.sway||0)*z,c=o.col||WHITE,a=o.a??1;if(o.rot){const q=Math.cos(o.rot),w=Math.sin(o.rot);quad(f[0],f[1],f[2],f[3],f[4],2048,X+l*q-t*w,Y+l*w+t*q,X+r*q-t*w,Y+r*w+t*q,X+r*q-b*w,Y+r*w+b*q,X+l*q-b*w,Y+l*w+b*q,c,a,o.flash||0,o.add||0,o.dis||0)}
 else quad(f[0],f[1],f[2],f[3],f[4],2048,X+l+sh,Y+t,X+r+sh,Y+t,X+r,Y+b,X+l,Y+b,c,a,o.flash||0,o.add||0,o.dis||0)};

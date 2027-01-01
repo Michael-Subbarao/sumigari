@@ -209,8 +209,8 @@ $('#bPlay').onclick=start;$('#bBook').onclick=()=>{Snd.init();book(save.deck)};$
 document.addEventListener('gesturestart',e=>e.preventDefault());document.addEventListener('contextmenu',e=>e.preventDefault());bindLesson();
 addEventListener('resize',()=>{R.resize();if(G.mode==='brush'){raw=[];pts=[];sizeDraw()}if(L&&L.mode!=='read'){const d=Math.min(devicePixelRatio||1,2),c=$('#lc');L.S=$('.pad').clientWidth;c.width=c.height=L.S*d;L.cur=null}})}
 // ---- loop, with an automatic quality step for slow phones
-let still=0,last=0,slow=0,bad=0,lost=0;function oops(m){let e=$('#oops');if(!e){e=h('div','',document.body);e.id='oops'}e.textContent=m}
-function frame(t){requestAnimationFrame(frame);if(!R.ok){if(++lost===240)oops('The phone stopped drawing the game. Please reload this page.');return}if(lost){lost=0;$('#oops')?.remove()}try{tick_(t)}catch(e){if(!bad++){console.error(e);oops('Something broke: '+String(e.message||e).slice(0,140)+'. Please send a screenshot of this.')}}}
+let still=0,last=0,slow=0,bad=0,lost=0,fine=0;function oops(m){let e=$('#oops');if(!e){e=h('div','',document.body);e.id='oops';e.onclick=()=>e.remove()}e.textContent=m}
+function frame(t){requestAnimationFrame(frame);if(!R.ok){if(++lost===240)oops('The phone stopped drawing the game. Please reload this page.');return}if(lost){lost=0;$('#oops')?.remove()}try{tick_(t);if(bad&&++fine===300){bad=fine=0;$('#oops')?.remove()}}catch(e){fine=0;if(!bad++){console.error(e);oops('Something broke: '+String(e.message||e).slice(0,140)+'. Please send a screenshot of this. Tap to close.')}}}
 function tick_(t){let dt=(t-last)/1000;last=t;if(dt>.25)dt=.016;if(G.mode==='play'){slow=slow*.97+(dt>.024?1:0)*.03;if(slow>.5&&R.quality>.4){R.quality-=.15;slow=0;R.resize()}}dt=Math.min(dt,.11);G.rt+=dt;
 G.bm=(G.bm||0)+((G.mode==='brush'?1:0)-(G.bm||0))*Math.min(1,dt*11);
 if(G.mode==='title'||G.mode==='win'){const q=G.tableau(dt,{dawn:G.mode==='win'});{const e=$('#hero'),hh=q.m*(innerWidth/innerHeight<.8?1.0:.90),w=hh*760/900;e.style.height=hh+'px';e.style.left=(q.cx-w*.47)+'px';e.style.top=(q.gy-hh*.865)+'px'}if(L)lessonFrame(dt);return}

@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 9,
  "app": 1,
  "files": {
   "assets/atlas0.webp": "3e3fc80356ef483ed3643ece8e5774b8e4e4b10f859878441f7fa5fd291d99db",
@@ -55,12 +55,12 @@
   "js/deck7.js": "bfd8637360bda802219945e34111beb8853eb6fcc84bb2102e5965bd9c1df501",
   "js/decks.js": "56c5a05ad1d0ecd6e1a0eb38697a56f2afa29e653762c3f7b1e5dbf59a13c380",
   "js/game.js": "82c85e4c328e4383590f1a45be2bb62d404fe40d2f55bc2e38628cbbe15fda94",
-  "js/gl.js": "70feb18d4f8c1d637a1c46c3cdd83cf1862b7b2ab33e5de7dc9daafc04ac69e3",
+  "js/gl.js": "991f5a02afda0e4869fbed04b8e0d6966c07e8c52e977c12e977f8df748dc474",
   "js/kanji-data.js": "eb15ee6bcb66ad7f7d18eb073b5fb989a545ac22706e3f2a2933bc5f8fdb75e8",
   "js/quest.js": "fef7b3dc8fd723d4c929fe380ffc04ad8d59809d36a3052ea437ad324f47eb38",
   "js/recog.js": "0fa0b0deb8c02e0592e273c8d8cad3ce1bbd676eb6610c97b2462a68f02ec8ad",
   "js/spells.js": "9a31895ed6afe3324d24f20f1a286ffa35869b7e522352de8d55a5b51441af24",
-  "js/ui.js": "422eedd00cf47301a7b077524129c3092476299659ea58c2f5cb2d6f7051fd3a",
+  "js/ui.js": "7858b73d9e6ce85e5fca6faf5c31b01fc5d816e7382de15c008873691d8f6803",
   "js/words1.js": "7bc198fcf3d0b374003346f1672f238fc2d8a7bde38d16b71f4672e719fdac6b",
   "js/words2.js": "fbc3cfc979655529a5769077e1ea333f78076caf4592cedd2064fad96b909fbb",
   "js/words3.js": "89d82aabaa81d0db7fce5e22c6ad9a005bbfc6728f16b94ec7d5440e9c3c6177",
