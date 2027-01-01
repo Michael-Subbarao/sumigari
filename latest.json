@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "app": 1,
  "files": {
   "assets/atlas0.webp": "3e3fc80356ef483ed3643ece8e5774b8e4e4b10f859878441f7fa5fd291d99db",
@@ -35,10 +35,10 @@
   "assets/hero.webp": "74dd157606a27cb861f72ce62bfe8fec0733f0a8f198eef1b1ea4db8026e0d1d",
   "assets/mount.webp": "e8c9ee6521316819e008078feefb8b62bc6f3d53e83ffd4e5c207563e983b184",
   "assets/paper.webp": "e5485db975fecf6e784a45710e5fac5d307f3faf7b89cae0fc367caa73edbef3",
-  "fonts/KaiseiTokumin-Bold.woff2": "20a9992f01357ef03ccf143a9c6af6b1892b3a972df6e2052e4c676f63334d64",
-  "fonts/KaiseiTokumin-ExtraBold.woff2": "facac5955a3736390ca38e1c004f566c6023a2e18d5ba472db338fbcdadfea3c",
-  "fonts/KaiseiTokumin-Regular.woff2": "b0312734dea6a2e2348ccbb668b29d696e5fb7a3cd3c9d46b5ff639d35610ccb",
-  "fonts/YujiBoku-Regular.woff2": "4bfcdc6281788a84eda3fba8eef638c84a7e5ed542557eccdfffdd8e21c68771",
+  "fonts/KaiseiTokumin-Bold.woff2": "c33ddffab99cd09aa053b06372813d466fe60c9f7e61d5bfc5cad0991510b0f2",
+  "fonts/KaiseiTokumin-ExtraBold.woff2": "dde4ddd0b4330374ec64be8bf3f9443491b4b4609531ace3b53e1e59c0a00b7e",
+  "fonts/KaiseiTokumin-Regular.woff2": "0e4c56e0b4d3d17db02aabf8e1533526f4d52efe9a7d576592a6587f0217a8fa",
+  "fonts/YujiBoku-Regular.woff2": "e6d43a7c87166864e1186187cf13d26c18769bef93f206cf87b3c09f9342de91",
   "fonts/fonts.css": "95246e113cde004f7574e21ef89e2efe59cdb579635ae63315647bf0d8e2cc7e",
   "fonts/kaiseitokumin_OFL.txt": "6c5445d4febbf6d84025b874a85c51e7e4bfa7495279eccdb4c317a6de857b46",
   "fonts/yujiboku_OFL.txt": "ef7c85c72ae94381c8bc4832ae4e6fbabdeafa2bb8a31313cd75dce95a690256",
