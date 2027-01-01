@@ -26,6 +26,8 @@ const t=pick(P),near=o=>[...o.w].some(c=>t.w.includes(c))?0:1,same=(a,b)=>a.w===
 // a pedlar wants three things, in any order, before he moves on
 tanu(){const L=known();if(L.length<4||S().deck>5&&L.length<6)return null;const it=[],not=[];for(let i=0;i<3;i++){const k=Deck.ask(L,S().k,not)||pick(L.filter(c=>!not.includes(c)));if(!k||not.includes(k))return null;not.push(k);it.push({k,ask:T().wording(k)})}return{...spot(180),k:'tanu',it,s:96,left:55}}};
 const make=()=>{const W=[['riddle',1.1],['stone',1],['child',1],['tanu',.8]].filter(a=>a[0]!==Q.last).sort((a,b)=>Math.random()**(1/b[1])-Math.random()**(1/a[1]));for(const[n]of[...W,['riddle']]){const s=MAKE[n]();if(s){s.t=0;s.near=0;Q.last=n;return s}}return null};
+// props step aside for a puzzle place and its signs
+const by=(p,o)=>Math.abs(p.x-o.x)<84&&p.y>o.y-56&&p.y<o.y+110;Q.near=p=>{const s=Q.site;return!!s&&(s.signs?s.signs.some(g=>by(p,g)):by(p,s))};
 Q.make=n=>{const s=MAKE[n]();if(s){s.t=0;s.near=0;Q.site=s}return s};
 // ---- rewards
 function done(s,a,b){const p=G.p;s.ok=s.t;Q.help++;Q.total++;S().qn=(S().qn||0)+1;Q.next=20;G.white=Math.max(G.white,.35);Snd.p('grand',3);G.ring(s.x,s.y,20,240,.7,[1,.86,.45],1);G.mend(s.x,s.y,260);for(let i=0;i<5;i++)G.drop(s.x+rnd(-40,40),s.y+rnd(0,40),2);UI.toast(a,b);

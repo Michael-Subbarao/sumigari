@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "app": 1,
  "files": {
   "assets/atlas0.webp": "3e3fc80356ef483ed3643ece8e5774b8e4e4b10f859878441f7fa5fd291d99db",
@@ -54,10 +54,10 @@
   "js/deck6.js": "d59f426399fa8205efa9f60dc5216050b5ea4aec4945139a72ac647db313ca26",
   "js/deck7.js": "bfd8637360bda802219945e34111beb8853eb6fcc84bb2102e5965bd9c1df501",
   "js/decks.js": "56c5a05ad1d0ecd6e1a0eb38697a56f2afa29e653762c3f7b1e5dbf59a13c380",
-  "js/game.js": "01affa36f7c46d944490aecbe7aaf044d5721e96d7452c1d80fd03c83e97fe4d",
+  "js/game.js": "ee9905eea526087f387f73058689a1ed3cbfd5721aea7d51fba78cfe6823f7c2",
   "js/gl.js": "70feb18d4f8c1d637a1c46c3cdd83cf1862b7b2ab33e5de7dc9daafc04ac69e3",
   "js/kanji-data.js": "eb15ee6bcb66ad7f7d18eb073b5fb989a545ac22706e3f2a2933bc5f8fdb75e8",
-  "js/quest.js": "6850fa8c211eb0a663694cd39f24f0aaa67402c2d4b92dc2b331654565d3ae37",
+  "js/quest.js": "0d32568886f91635f1b7a443aa42e90629a692ef94c621e88791d582083e5288",
   "js/recog.js": "0fa0b0deb8c02e0592e273c8d8cad3ce1bbd676eb6610c97b2462a68f02ec8ad",
   "js/spells.js": "9a31895ed6afe3324d24f20f1a286ffa35869b7e522352de8d55a5b51441af24",
   "js/ui.js": "934a0194f9db2513fd93a426921079389ffc2e1d88269aeef515b79c745dfc7f",
