@@ -9,19 +9,20 @@
 <div id="appar" aria-hidden="true"></div>
 <div id="title" class="scr"><img id="hero" alt="" draggable="false">
  <div class="logo"><h1><span lang="ja">墨狩</span></h1><p>Sumigari, the ink hunter</p></div>
- <div class="menu"><button id="upd" hidden>A new version is ready. Tap to use it.</button><div id="dkw"><p id="dkInfo"></p><div id="decks" role="group" aria-label="Kanji deck"></div></div><button class="btn red" id="bPlay">Enter the night</button><button class="btn" id="bBook">Book of kanji</button><button class="btn sm" id="bSet">Settings</button><label class="hard" id="lHard" hidden><input type="checkbox" id="cHard"> Blood moon (harder)</label></div></div>
+ <div class="menu"><button id="upd" hidden>A new version is ready. Tap to use it.</button><div id="dkw"><div id="trk" class="seg" role="radiogroup" aria-label="How you cast"><button class="dk" role="radio" data-t="w">Write</button><button class="dk" role="radio" data-t="r">Read only</button></div><p id="dkInfo"></p><div id="decks" role="group" aria-label="Kanji deck"></div></div><button class="btn red" id="bPlay">Enter the night</button><button class="btn" id="bBook">Book of kanji</button><button class="btn sm" id="bSet">Settings</button><label class="hard" id="lHard" hidden><input type="checkbox" id="cHard"> Blood moon (harder)</label></div></div>
 <div id="hud" hidden>
  <div id="bars"><div class="bar hp"><i></i><b></b></div><div class="bar ink"><i></i><b></b></div><div class="bar xp"><i></i></div></div>
  <div id="sky"><div class="arc"><i id="moon"></i></div><span id="lvl"></span><span id="help" title="Helped in this land"></span></div>
  <button id="bPause" aria-label="Pause"><i></i><i></i></button>
  <div id="bless"></div>
  <div id="boss" hidden><p></p><div class="bar"><i></i></div><small></small></div>
- <button id="bBrush" aria-label="Paint a kanji"><canvas width="220" height="220"></canvas><img alt="" id="bbImg"></button>
+ <button id="bBrush" aria-label="Cast a kanji"><canvas width="220" height="220"></canvas><img alt="" id="bbImg"></button>
  <div id="chain" hidden></div>
 </div>
 <div id="coach" hidden></div><div id="stick" hidden><i></i></div>
 <div id="draw" hidden><canvas id="dc"></canvas><canvas id="dl"></canvas><div id="dtop"><p id="dmsg"></p></div><div id="tray"></div><div id="dbtn"><button class="btn sm" id="dUndo">Undo</button><button class="btn sm red" id="dDone" hidden>Done</button><button class="btn sm" id="dBack">Close</button></div></div>
-<div id="lesson" class="scr" hidden><div class="lg"><canvas class="lwash" width="600" height="600"></canvas><img alt=""></div><div class="lr"><div class="lhead"><span class="big" lang="ja"></span><div><h2></h2><p class="rd"></p></div></div><p class="mn"></p><div class="pad"><canvas id="lc"></canvas></div><p class="lmsg" aria-live="polite"></p><div class="lbtn"><button class="btn sm" id="lBack" hidden>Trace again</button><button class="btn sm" id="lSkip">Show me</button><button class="btn sm" id="lPass">Skip lesson</button><button class="btn sm red" id="lGo" hidden>Continue</button></div></div></div>
+<div id="read" hidden><div id="rtiles"></div><div id="rbig" lang="ja"></div><p id="rmsg" aria-live="polite"></p><div id="rans" class="answers"></div><button class="btn sm" id="rBack">Close</button></div>
+<div id="lesson" class="scr" hidden><div class="lg"><canvas class="lwash" width="600" height="600"></canvas><img alt=""></div><div class="lr"><div class="lhead"><span class="big" lang="ja"></span><div><h2></h2><p class="rd"></p></div></div><p class="mn"></p><div class="pad"><canvas id="lc"></canvas></div><div id="lq"></div><p class="lmsg" aria-live="polite"></p><div class="lbtn"><button class="btn sm" id="lBack" hidden>Trace again</button><button class="btn sm" id="lSkip">Show me</button><button class="btn sm" id="lPass">Skip lesson</button><button class="btn sm red" id="lGo" hidden>Continue</button></div></div></div>
 <div id="level" class="scr" hidden><h2></h2><p class="sub"></p><div class="cards"></div><button class="btn sm" id="lvSkip">Skip and refill ink</button></div>
 <div id="pause" class="scr dim" hidden><div class="scroll"><h2>The night holds its breath</h2><div id="pk"></div><div class="row"><button class="btn red" id="pGo">Resume</button><button class="btn" id="pQuit">End this hunt</button></div><div class="row"><button class="btn sm" id="pSet">Settings</button></div></div></div>
 <div id="set" class="scr dim" hidden><div class="scroll"><h2>Settings</h2>
