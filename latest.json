@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "app": 1,
  "files": {
   "assets/atlas0.webp": "3e3fc80356ef483ed3643ece8e5774b8e4e4b10f859878441f7fa5fd291d99db",
@@ -42,7 +42,7 @@
   "fonts/fonts.css": "95246e113cde004f7574e21ef89e2efe59cdb579635ae63315647bf0d8e2cc7e",
   "fonts/kaiseitokumin_OFL.txt": "6c5445d4febbf6d84025b874a85c51e7e4bfa7495279eccdb4c317a6de857b46",
   "fonts/yujiboku_OFL.txt": "ef7c85c72ae94381c8bc4832ae4e6fbabdeafa2bb8a31313cd75dce95a690256",
-  "index.html": "1eca526e68dc94d77b080cf1c8e8dc05754efba91168db406b0097c8512a4304",
+  "index.html": "632b322de17fd0c7143af347d76e3a80c6c2f48a9b03593c9316574b9e165772",
   "js/atlas.js": "edfa94da91fd3d9d9f86c7c3e57a6263eb68e0215c76d44c058316c4f144f434",
   "js/audio.js": "f64438f4a556c0c8849ded83c2da1b76f53c79854128d28c9a06c87c970789b0",
   "js/brush.js": "19ac19f1fbc1a07964d29f9ceb79a2b7fbb5f29e74cdbcb011118707e90c72d6",
@@ -54,13 +54,13 @@
   "js/deck6.js": "d59f426399fa8205efa9f60dc5216050b5ea4aec4945139a72ac647db313ca26",
   "js/deck7.js": "bfd8637360bda802219945e34111beb8853eb6fcc84bb2102e5965bd9c1df501",
   "js/decks.js": "56c5a05ad1d0ecd6e1a0eb38697a56f2afa29e653762c3f7b1e5dbf59a13c380",
-  "js/game.js": "42cb4f41f22201e1332a7afa8d9d6669c1798aa2daa5ba72bd7dfa8d158d0593",
+  "js/game.js": "ddd7c1595a1a387801e2c96fa29a05998f06bef87cd8733f739c18150e8f407a",
   "js/gl.js": "991f5a02afda0e4869fbed04b8e0d6966c07e8c52e977c12e977f8df748dc474",
   "js/kanji-data.js": "eb15ee6bcb66ad7f7d18eb073b5fb989a545ac22706e3f2a2933bc5f8fdb75e8",
   "js/quest.js": "fd0445dbf4743d2bf7573492c4b5985698566c232ad7c18b72538cbd5e33a170",
   "js/recog.js": "0fa0b0deb8c02e0592e273c8d8cad3ce1bbd676eb6610c97b2462a68f02ec8ad",
   "js/spells.js": "9a31895ed6afe3324d24f20f1a286ffa35869b7e522352de8d55a5b51441af24",
-  "js/ui.js": "df44367a2b272c2d0b5eac4d83c5e60519b85cac2b3e18f0ff4eeed866f98f74",
+  "js/ui.js": "42e2ef3375b1fb8d936b7e5f4f1e2121fbec97927860734cdeb821f2f1d1b3de",
   "js/words1.js": "7bc198fcf3d0b374003346f1672f238fc2d8a7bde38d16b71f4672e719fdac6b",
   "js/words2.js": "fbc3cfc979655529a5769077e1ea333f78076caf4592cedd2064fad96b909fbb",
   "js/words3.js": "89d82aabaa81d0db7fce5e22c6ad9a005bbfc6728f16b94ec7d5440e9c3c6177",
@@ -68,6 +68,6 @@
   "js/words5.js": "8fc6ee3bd4566e40a036f12787d346240c8e85db90aeb56706b7ecd3e3a49d9d",
   "js/words6.js": "3e82f678038300f54bf8c46a93d7c5785d39a8048e1bdcde7c704d06712710cd",
   "js/words7.js": "0070706a3f2615317bad26e00624176cc70ae8d457828c9e3fd8c3f854bd961e",
-  "style.css": "dc43cc75fcd99a338af0231acfd44de52a4fe8759fef6998b943feb2840ba472"
+  "style.css": "1bd1477b51fbe2d78e799fbd6f790bbb8390edf91ec9dc51c8924023c1672a86"
  }
 }
