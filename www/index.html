@@ -21,7 +21,7 @@
  <button id="bPuz" hidden><img alt=""><b></b></button>
  <div id="chain" hidden></div>
 </div>
-<div id="coach" hidden></div><div id="stick" hidden><i></i></div>
+<button id="bSkip" class="btn sm" hidden>Skip</button><div id="hand" hidden></div><div id="coach" hidden></div><div id="stick" hidden><i></i></div>
 <div id="draw" hidden><div id="dcard" hidden><div class="dtop2"><img alt=""><div class="dtxt"></div></div><p class="dmsg2" aria-live="polite"></p><div class="dpad"></div></div><canvas id="dc"></canvas><canvas id="dl"></canvas><div id="dtop"><p id="dmsg"></p></div><div id="dopts"></div><div id="tray"></div><div id="dbtn"><button class="btn sm" id="dHint" hidden>Show me</button><button class="btn sm" id="dUndo">Undo</button><button class="btn sm red" id="dDone" hidden>Done</button><button class="btn sm red" id="dGo" hidden>Paint it myself</button><button class="btn sm" id="dBack">Close</button></div></div>
 <div id="read" hidden><div id="rtiles"></div><div id="rbig" lang="ja"></div><p id="rmsg" aria-live="polite"></p><div id="rans" class="answers"></div><button class="btn sm" id="rBack">Close</button></div>
 <div id="lesson" class="scr" hidden><div class="lg"><canvas class="lwash" width="600" height="600"></canvas><img alt=""></div><div class="lr"><div class="lhead"><span class="big" lang="ja"></span><div><h2></h2><p class="rd"></p></div></div><p class="mn"></p><div class="pad"><canvas id="lc"></canvas></div><div id="lq"></div><p class="lmsg" aria-live="polite"></p><div class="lbtn"><button class="btn sm" id="lBack" hidden>Trace again</button><button class="btn sm" id="lSkip">Show me</button><button class="btn sm" id="lPass">Skip lesson</button><button class="btn sm red" id="lGo" hidden>Continue</button></div></div></div>
@@ -31,6 +31,7 @@
 <h3 id="sRdL">Show Japanese readings in</h3><div class="seg" role="radiogroup" aria-labelledby="sRdL"><button class="dk" data-v="romaji">Romaji</button><button class="dk" data-v="both">Both</button><button class="dk" data-v="kana">Kana</button></div><p class="ex"></p>
 <label class="en"><input type="checkbox" id="oEn"> Show English meanings<small>Off: seals ask only in Japanese, by sound and inside words</small></label>
 <div class="sl"><label><input type="checkbox" id="oBig"> Larger text</label><label><input type="checkbox" id="oEasy"> Forgiving strokes</label><label><input type="checkbox" id="oCalm"> Less shaking and flashing</label><label><input type="checkbox" id="oLeft"> Brush button on the left</label><label><input type="checkbox" id="oVoice"> Read words aloud</label><label><input type="checkbox" id="oSnd"> Sound</label><label><input type="checkbox" id="oMus"> Music</label></div>
+<p><button class="btn sm" id="sIntro">Play the opening again</button></p>
 <p id="sUp" hidden><span></span> <button class="btn sm" id="sCheck">Check for updates</button></p>
 <details><summary>Move progress to another device</summary><p>Copy this code, then paste it into the same box in the other copy of the game and tap Load.</p><textarea id="sCode" rows="3" spellcheck="false" aria-label="Progress code"></textarea><div class="row"><button class="btn sm" id="sCopy">Copy</button><button class="btn sm" id="sLoad">Load</button></div><p id="sMsg" aria-live="polite"></p></details>
 <div class="row"><button class="btn red" id="sX">Done</button></div></div></div>
